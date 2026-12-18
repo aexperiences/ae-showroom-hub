@@ -1,5 +1,5 @@
 /* ============================================================================
-   4BARREL OS · a vertical of the AE Hub Core — the operating system for a
+   4BARREL OS · a vertical of the AE Hub Core — the accelerated office system for a
    boutique used-car dealership. Edit this file to rebrand.
    Accelerated Experiences, LLC.
    ============================================================================ */
